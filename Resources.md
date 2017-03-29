@@ -1,5 +1,3 @@
-# Resources
-
 The resources folders contain the pieces that will be 
 used to create Epilogue resources. All the resources, 
 except the UserGroupXref resource, are created based on 
