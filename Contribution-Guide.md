@@ -1,3 +1,5 @@
+# Contribution Guide
+
 For wiki contributions, try to keep markdown files out of 
 the miscWikiPages folder. This folder is for wiki files that 
 don't belong to a folder in the code. Build the wiki with 
