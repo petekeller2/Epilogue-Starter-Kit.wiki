@@ -1,6 +1,6 @@
 # Stats
 
-### Number of Files: 101
+### Number of Files: 102
 
  .babelrc                                           |     4 +
 
@@ -32,7 +32,7 @@
 
  miscWikiPages/readme.md                            |     7 +
 
- notes.md                                           |     5 +
+ notes.md                                           |     7 +
 
  package-lock.json                                  | 12867 +++++++++++++++++++
 
@@ -54,13 +54,13 @@
 
  src/auth/endpoints.js                              |   112 +
 
- src/auth/epilogueAuth.js                           |   322 +
+ src/auth/epilogueAuth.js                           |   327 +
 
  src/auth/groupPermissions.json                     |     5 +
 
  src/auth/groups.js                                 |   159 +
 
- src/auth/passport.js                               |   193 +
+ src/auth/passport.js                               |   196 +
 
  src/auth/permissionConversions.js                  |   428 +
 
@@ -120,7 +120,7 @@
 
  src/resourcesBuilder/template/model.js             |    11 +
 
- src/server.js                                      |   120 +
+ src/server.js                                      |   128 +
 
  src/utilities.js                                   |   192 +
 
@@ -134,11 +134,13 @@
 
  test/httpTests/permissions/readme.md               |     5 +
 
- test/httpTests/readme.md                           |     9 +
+ test/httpTests/readme.md                           |    12 +
 
  test/mainConfigTest.json                           |   146 +
 
  test/manualTests/readme.md                         |     8 +
+
+ test/manualTests/tests/3-3-18/notes.md             |     3 +
 
  .../manualTests/tests/3-4-17/Manual Test Cases.csv |    87 +
 
@@ -204,4 +206,4 @@
 
  wikiConfig.json                                    |     9 +
 
-### Total Lines of Code: 19450
+### Total Lines of Code: 19474
