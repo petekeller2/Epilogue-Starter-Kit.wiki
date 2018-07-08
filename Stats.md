@@ -1,6 +1,6 @@
 # Stats
 
-### Number of Files: 102
+### Number of Files: 106
 
  .babelrc                                           |     4 +
 
@@ -28,11 +28,13 @@
 
  miscWikiPages/Contribution-Guide.md                |    20 +
 
+ miscWikiPages/Epilogue-Starter-Kit-Tables.md       |     8 +
+
  miscWikiPages/Home.md                              |     9 +
 
  miscWikiPages/readme.md                            |     7 +
 
- notes.md                                           |     7 +
+ notes.md                                           |     3 +
 
  package-lock.json                                  | 12867 +++++++++++++++++++
 
@@ -54,7 +56,7 @@
 
  src/auth/endpoints.js                              |   112 +
 
- src/auth/epilogueAuth.js                           |   327 +
+ src/auth/epilogueAuth.js                           |   322 +
 
  src/auth/groupPermissions.json                     |     5 +
 
@@ -104,7 +106,7 @@
 
  src/resources/index.js                             |     5 +
 
- src/resources/readme.md                            |   166 +
+ src/resources/readme.md                            |   178 +
 
  src/resourcesBuilder/modelFields.js                |    19 +
 
@@ -140,7 +142,13 @@
 
  test/manualTests/readme.md                         |     8 +
 
+ .../manualTests/tests/3-3-18/Manual Test Cases.csv |    87 +
+
+ .../tests/3-3-18/Manual Test Cases.html            |    39 +
+
  test/manualTests/tests/3-3-18/notes.md             |     3 +
+
+ test/manualTests/tests/3-3-18/resources/sheet.css  |     1 +
 
  .../manualTests/tests/3-4-17/Manual Test Cases.csv |    87 +
 
@@ -206,4 +214,4 @@
 
  wikiConfig.json                                    |     9 +
 
-### Total Lines of Code: 19474
+### Total Lines of Code: 19612
